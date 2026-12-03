@@ -32,7 +32,7 @@ This information may be used for advertising, fraud prevention, measurement, and
 
 You can learn more about how Google handles information here:
 
-https://policies.google.com/privacy
+[Google Privacy Policy](https://policies.google.com/privacy)
 
 ## 3. Internet Connection
 
